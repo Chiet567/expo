@@ -1,0 +1,1073 @@
+{
+	"knownSymbols": {
+		"Product": [
+			{
+				"name": "Product",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\types\\index.ts",
+				"type": "interface",
+				"isDefault": false
+			}
+		],
+		"Animal": [
+			{
+				"name": "Animal",
+				"module": "@/types",
+				"isDefault": true
+			},
+			{
+				"name": "Animal",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\types\\index.ts",
+				"type": "interface",
+				"isDefault": false
+			}
+		],
+		"Sale": [
+			{
+				"name": "Sale",
+				"module": "@/types",
+				"isDefault": true
+			},
+			{
+				"name": "Sale",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\types\\index.ts",
+				"type": "interface",
+				"isDefault": false
+			}
+		],
+		"FarmStats": [
+			{
+				"name": "FarmStats",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\types\\index.ts",
+				"type": "interface",
+				"isDefault": false
+			}
+		],
+		"User": [
+			{
+				"name": "User",
+				"module": "lucide-react-native",
+				"isDefault": false
+			},
+			{
+				"name": "User",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\types\\index.ts",
+				"type": "interface",
+				"isDefault": false
+			}
+		],
+		"useStats": [
+			{
+				"name": "useStats",
+				"module": "@/hooks/useStats",
+				"isDefault": false
+			},
+			{
+				"name": "useStats",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\hooks\\useStats.ts",
+				"type": "function",
+				"isDefault": false
+			}
+		],
+		"useSales": [
+			{
+				"name": "useSales",
+				"module": "@/hooks/useStats",
+				"isDefault": false
+			},
+			{
+				"name": "useSales",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\hooks\\useStats.ts",
+				"type": "function",
+				"isDefault": false
+			}
+		],
+		"useQuery": [
+			{
+				"name": "useQuery",
+				"module": "@tanstack/react-query",
+				"isDefault": false
+			}
+		],
+		"supabase": [
+			{
+				"name": "supabase",
+				"module": "@/lib/supabase",
+				"isDefault": false
+			},
+			{
+				"name": "supabase",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\supabase.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"type { FarmStats": [
+			{
+				"name": "type { FarmStats",
+				"module": "@/types",
+				"isDefault": true
+			}
+		],
+		"useRealtimeProducts": [
+			{
+				"name": "useRealtimeProducts",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\hooks\\useRealtime.ts",
+				"type": "function",
+				"isDefault": false
+			}
+		],
+		"useRealtimeAnimals": [
+			{
+				"name": "useRealtimeAnimals",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\hooks\\useRealtime.ts",
+				"type": "function",
+				"isDefault": false
+			}
+		],
+		"useRealtimeSales": [
+			{
+				"name": "useRealtimeSales",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\hooks\\useRealtime.ts",
+				"type": "function",
+				"isDefault": false
+			}
+		],
+		"useRealtime": [
+			{
+				"name": "useRealtime",
+				"module": "@/hooks/useRealtime",
+				"isDefault": false
+			},
+			{
+				"name": "useRealtime",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\hooks\\useRealtime.ts",
+				"type": "function",
+				"isDefault": true
+			}
+		],
+		"useEffect": [
+			{
+				"name": "useEffect",
+				"module": "react",
+				"isDefault": true
+			}
+		],
+		"useCallback": [
+			{
+				"name": "useCallback",
+				"module": "react",
+				"isDefault": false
+			}
+		],
+		"useQueryClient": [
+			{
+				"name": "useQueryClient",
+				"module": "@tanstack/react-query",
+				"isDefault": false
+			}
+		],
+		"type { Product": [
+			{
+				"name": "type { Product",
+				"module": "@/types",
+				"isDefault": true
+			}
+		],
+		"useProducts": [
+			{
+				"name": "useProducts",
+				"module": "@/hooks/useProducts",
+				"isDefault": false
+			},
+			{
+				"name": "useProducts",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\hooks\\useProducts.ts",
+				"type": "function",
+				"isDefault": false
+			}
+		],
+		"useMutation": [
+			{
+				"name": "useMutation",
+				"module": "@tanstack/react-query",
+				"isDefault": false
+			}
+		],
+		"useAuth": [
+			{
+				"name": "useAuth",
+				"module": "@/hooks/useAuth",
+				"isDefault": false
+			},
+			{
+				"name": "useAuth",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\hooks\\useAuth.ts",
+				"type": "function",
+				"isDefault": false
+			}
+		],
+		"useState": [
+			{
+				"name": "useState",
+				"module": "react",
+				"isDefault": true
+			}
+		],
+		"type { User": [
+			{
+				"name": "type { User",
+				"module": "@/types",
+				"isDefault": true
+			}
+		],
+		"useAnimals": [
+			{
+				"name": "useAnimals",
+				"module": "@/hooks/useAnimals",
+				"isDefault": false
+			},
+			{
+				"name": "useAnimals",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\hooks\\useAnimals.ts",
+				"type": "function",
+				"isDefault": false
+			}
+		],
+		"type { Animal": [
+			{
+				"name": "type { Animal",
+				"module": "@/types",
+				"isDefault": true
+			}
+		],
+		"neonColors": [
+			{
+				"name": "neonColors",
+				"module": "@/constants/colors",
+				"isDefault": false
+			},
+			{
+				"name": "neonColors",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\constants\\colors.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"glowEffects": [
+			{
+				"name": "glowEffects",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\constants\\colors.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"default": [
+			{
+				"name": "default",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\constants\\colors.ts",
+				"isDefault": false
+			}
+		],
+		"Database": [
+			{
+				"name": "Database",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\supabase.ts",
+				"type": "type",
+				"isDefault": false
+			}
+		],
+		"AsyncStorage": [
+			{
+				"name": "AsyncStorage",
+				"module": "@react-native-async-storage/async-storage",
+				"isDefault": true
+			}
+		],
+		"createClient": [
+			{
+				"name": "createClient",
+				"module": "@supabase/supabase-js",
+				"isDefault": false
+			}
+		],
+		"animations": [
+			{
+				"name": "animations",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\animations.ts",
+				"type": "const",
+				"isDefault": true
+			}
+		],
+		"createAnimationValues": [
+			{
+				"name": "createAnimationValues",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\animations.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"useScrollAnimation": [
+			{
+				"name": "useScrollAnimation",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\animations.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"pageTransitions": [
+			{
+				"name": "pageTransitions",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\animations.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"cardHover": [
+			{
+				"name": "cardHover",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\animations.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"useLoadingAnimation": [
+			{
+				"name": "useLoadingAnimation",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\animations.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"animateProgress": [
+			{
+				"name": "animateProgress",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\animations.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"typewriter": [
+			{
+				"name": "typewriter",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\animations.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"neonFlicker": [
+			{
+				"name": "neonFlicker",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\animations.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"countUp": [
+			{
+				"name": "countUp",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\animations.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"wave": [
+			{
+				"name": "wave",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\animations.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"magneticEffect": [
+			{
+				"name": "magneticEffect",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\animations.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"ripple": [
+			{
+				"name": "ripple",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\lib\\animations.ts",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"Animated": [
+			{
+				"name": "Animated",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"Easing": [
+			{
+				"name": "Easing",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"Dimensions": [
+			{
+				"name": "Dimensions",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"AuthLayout": [
+			{
+				"name": "AuthLayout",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\app\\_layout.tsx",
+				"type": "function",
+				"isDefault": true
+			}
+		],
+		"Stack": [
+			{
+				"name": "Stack",
+				"module": "expo-router",
+				"isDefault": false
+			}
+		],
+		"ModalScreen": [
+			{
+				"name": "ModalScreen",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\app\\modal.tsx",
+				"type": "function",
+				"isDefault": true
+			}
+		],
+		"router": [
+			{
+				"name": "router",
+				"module": "expo-router",
+				"isDefault": false
+			}
+		],
+		"StatusBar": [
+			{
+				"name": "StatusBar",
+				"module": "expo-status-bar",
+				"isDefault": false
+			}
+		],
+		"Animal3D": [
+			{
+				"name": "Animal3D",
+				"module": "@/components/3d/Animal3D",
+				"isDefault": false
+			},
+			{
+				"name": "Animal3D",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\components\\3d\\Animal3D.tsx",
+				"type": "const",
+				"isDefault": true
+			}
+		],
+		"React": [
+			{
+				"name": "React",
+				"module": "react",
+				"isDefault": true
+			}
+		],
+		"{ useRef": [
+			{
+				"name": "{ useRef",
+				"module": "react",
+				"isDefault": true
+			}
+		],
+		"View": [
+			{
+				"name": "View",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"StyleSheet": [
+			{
+				"name": "StyleSheet",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"Platform": [
+			{
+				"name": "Platform",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"Svg": [
+			{
+				"name": "Svg",
+				"module": "react-native-svg",
+				"isDefault": true
+			}
+		],
+		"{ Circle": [
+			{
+				"name": "{ Circle",
+				"module": "react-native-svg",
+				"isDefault": true
+			}
+		],
+		"Ellipse": [
+			{
+				"name": "Ellipse",
+				"module": "react-native-svg",
+				"isDefault": true
+			}
+		],
+		"Path": [
+			{
+				"name": "Path",
+				"module": "react-native-svg",
+				"isDefault": true
+			}
+		],
+		"Rect": [
+			{
+				"name": "Rect",
+				"module": "react-native-svg",
+				"isDefault": true
+			}
+		],
+		"PixelLogo": [
+			{
+				"name": "PixelLogo",
+				"module": "@/components/pixel/PixelLogo",
+				"isDefault": false
+			},
+			{
+				"name": "PixelLogo",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\components\\pixel\\PixelLogo.tsx",
+				"type": "const",
+				"isDefault": true
+			}
+		],
+		"PixelIcon": [
+			{
+				"name": "PixelIcon",
+				"module": "@/components/pixel/PixelLogo",
+				"isDefault": false
+			},
+			{
+				"name": "PixelIcon",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\components\\pixel\\PixelLogo.tsx",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"FloatingPixels": [
+			{
+				"name": "FloatingPixels",
+				"module": "@/components/pixel/PixelLogo",
+				"isDefault": false
+			},
+			{
+				"name": "FloatingPixels",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\components\\pixel\\PixelLogo.tsx",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"NotFoundScreen": [
+			{
+				"name": "NotFoundScreen",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\app\\+not-found.tsx",
+				"type": "function",
+				"isDefault": true
+			}
+		],
+		"Link": [
+			{
+				"name": "Link",
+				"module": "expo-router",
+				"isDefault": false
+			}
+		],
+		"Text": [
+			{
+				"name": "Text",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"redirectSystemPath": [
+			{
+				"name": "redirectSystemPath",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\app\\+native-intent.tsx",
+				"type": "function",
+				"isDefault": false
+			}
+		],
+		"Product3D": [
+			{
+				"name": "Product3D",
+				"module": "@/components/3d/Product3D",
+				"isDefault": false
+			},
+			{
+				"name": "Product3D",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\components\\3d\\Product3D.tsx",
+				"type": "const",
+				"isDefault": true
+			}
+		],
+		"Polygon": [
+			{
+				"name": "Polygon",
+				"module": "react-native-svg",
+				"isDefault": true
+			}
+		],
+		"FarmScene": [
+			{
+				"name": "FarmScene",
+				"module": "@/components/3d/FarmScene",
+				"isDefault": false
+			},
+			{
+				"name": "FarmScene",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\components\\3d\\FarmScene.tsx",
+				"type": "const",
+				"isDefault": true
+			}
+		],
+		"NeonInput": [
+			{
+				"name": "NeonInput",
+				"module": "@/components/ui/NeonInput",
+				"isDefault": false
+			},
+			{
+				"name": "NeonInput",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\components\\ui\\NeonInput.tsx",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"TextInput": [
+			{
+				"name": "TextInput",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"ViewStyle": [
+			{
+				"name": "ViewStyle",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"TextStyle": [
+			{
+				"name": "TextStyle",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"NeonCard": [
+			{
+				"name": "NeonCard",
+				"module": "@/components/ui/NeonCard",
+				"isDefault": false
+			},
+			{
+				"name": "NeonCard",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\components\\ui\\NeonCard.tsx",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"TouchableOpacity": [
+			{
+				"name": "TouchableOpacity",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"NeonButton": [
+			{
+				"name": "NeonButton",
+				"module": "@/components/ui/NeonButton",
+				"isDefault": false
+			},
+			{
+				"name": "NeonButton",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\components\\ui\\NeonButton.tsx",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"StyleProp": [
+			{
+				"name": "StyleProp",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"LoadingSpinner": [
+			{
+				"name": "LoadingSpinner",
+				"module": "@/components/ui/LoadingSpinner",
+				"isDefault": false
+			},
+			{
+				"name": "LoadingSpinner",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\components\\ui\\LoadingSpinner.tsx",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"ThemeType": [
+			{
+				"name": "ThemeType",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\context\\ThemeContext.tsx",
+				"type": "type",
+				"isDefault": false
+			}
+		],
+		"[ThemeProvider": [
+			{
+				"name": "[ThemeProvider",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\context\\ThemeContext.tsx",
+				"type": "const",
+				"isDefault": false
+			}
+		],
+		"useTheme": [
+			{
+				"name": "useTheme",
+				"module": "@/context/ThemeContext",
+				"isDefault": false
+			},
+			{
+				"name": "useTheme",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\context\\ThemeContext.tsx",
+				"isDefault": true
+			}
+		],
+		"createContextHook": [
+			{
+				"name": "createContextHook",
+				"module": "@nkzw/create-context-hook",
+				"isDefault": true
+			}
+		],
+		"useMemo": [
+			{
+				"name": "useMemo",
+				"module": "react",
+				"isDefault": false
+			}
+		],
+		"TabLayout": [
+			{
+				"name": "TabLayout",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\app\\(tabs)\\_layout.tsx",
+				"type": "function",
+				"isDefault": true
+			}
+		],
+		"Tabs": [
+			{
+				"name": "Tabs",
+				"module": "expo-router",
+				"isDefault": false
+			}
+		],
+		"Home": [
+			{
+				"name": "Home",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"Package": [
+			{
+				"name": "Package",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"PawPrint": [
+			{
+				"name": "PawPrint",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"Store": [
+			{
+				"name": "Store",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"BarChart3": [
+			{
+				"name": "BarChart3",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"Info": [
+			{
+				"name": "Info",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"StatsScreen": [
+			{
+				"name": "StatsScreen",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\app\\(tabs)\\stats.tsx",
+				"type": "function",
+				"isDefault": true
+			}
+		],
+		"ScrollView": [
+			{
+				"name": "ScrollView",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"SafeAreaView": [
+			{
+				"name": "SafeAreaView",
+				"module": "react-native-safe-area-context",
+				"isDefault": false
+			}
+		],
+		"LinearGradient": [
+			{
+				"name": "LinearGradient",
+				"module": "expo-linear-gradient",
+				"isDefault": false
+			}
+		],
+		"TrendingUp": [
+			{
+				"name": "TrendingUp",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"TrendingDown": [
+			{
+				"name": "TrendingDown",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"DollarSign": [
+			{
+				"name": "DollarSign",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"ProfileScreen": [
+			{
+				"name": "ProfileScreen",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\app\\(tabs)\\profile.tsx",
+				"type": "function",
+				"isDefault": true
+			}
+		],
+		"{ useState": [
+			{
+				"name": "{ useState",
+				"module": "react",
+				"isDefault": true
+			}
+		],
+		"useRef": [
+			{
+				"name": "useRef",
+				"module": "react",
+				"isDefault": true
+			}
+		],
+		"ImagePicker": [
+			{
+				"name": "ImagePicker",
+				"module": "expo-image-picker",
+				"isDefault": true,
+				"asDefinition": "* as ImagePicker"
+			}
+		],
+		"ProductsScreen": [
+			{
+				"name": "ProductsScreen",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\app\\(tabs)\\products.tsx",
+				"type": "function",
+				"isDefault": true
+			}
+		],
+		"FlatList": [
+			{
+				"name": "FlatList",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"Image": [
+			{
+				"name": "Image",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"Modal": [
+			{
+				"name": "Modal",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"MarketScreen": [
+			{
+				"name": "MarketScreen",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\app\\(tabs)\\market.tsx",
+				"type": "function",
+				"isDefault": true
+			}
+		],
+		"ShoppingCart": [
+			{
+				"name": "ShoppingCart",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"Heart": [
+			{
+				"name": "Heart",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"Star": [
+			{
+				"name": "Star",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"X": [
+			{
+				"name": "X",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"Sparkles": [
+			{
+				"name": "Sparkles",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"DashboardScreen": [
+			{
+				"name": "DashboardScreen",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\app\\(tabs)\\index.tsx",
+				"type": "function",
+				"isDefault": true
+			}
+		],
+		"{ useEffect": [
+			{
+				"name": "{ useEffect",
+				"module": "react",
+				"isDefault": true
+			}
+		],
+		"AlertTriangle": [
+			{
+				"name": "AlertTriangle",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"AnimalsScreen": [
+			{
+				"name": "AnimalsScreen",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\app\\(tabs)\\animals.tsx",
+				"type": "function",
+				"isDefault": true
+			}
+		],
+		"AboutScreen": [
+			{
+				"name": "AboutScreen",
+				"path": "c:\\Users\\LENOVO\\OneDrive\\Documents\\expo\\app\\(tabs)\\about.tsx",
+				"type": "function",
+				"isDefault": true
+			}
+		],
+		"Linking": [
+			{
+				"name": "Linking",
+				"module": "react-native",
+				"isDefault": false
+			}
+		],
+		"Github": [
+			{
+				"name": "Github",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"Twitter": [
+			{
+				"name": "Twitter",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"Mail": [
+			{
+				"name": "Mail",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"Globe": [
+			{
+				"name": "Globe",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"Leaf": [
+			{
+				"name": "Leaf",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"Zap": [
+			{
+				"name": "Zap",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		],
+		"Shield": [
+			{
+				"name": "Shield",
+				"module": "lucide-react-native",
+				"isDefault": false
+			}
+		]
+	}
+}
